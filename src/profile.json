@@ -1,0 +1,70 @@
+{
+  "jobs": [
+    [
+      "Software Engineer",
+      "HyperBlox",
+      "Oct 2025 – Present",
+      "Maintain and troubleshoot Linux-based servers supporting containerized software applications and services.",
+      "Support application deployments, runtime installations, and system configurations through SSH and Linux CLI.",
+      "Execute, monitor, and troubleshoot Docker containers to maintain reliable application operations.",
+      "Diagnose application failures, network connectivity issues, authentication errors, and system permission issues.",
+      "Analyze system logs, container status, and server resource utilization to identify and resolve operational issues.",
+      "Resolved a server storage issue caused by 100% disk utilization, restoring system functionality and software installation capabilities."
+    ],
+    [
+      "Teaching Assistant",
+      "Rivier University",
+      "May 2024 – May 2025",
+      "Provided technical guidance on database management, SQL programming, and web development using HTML, CSS, JavaScript, and PHP.",
+      "Conducted hands-on laboratory sessions covering TCP/IP, IPv4, IPv6, LAN, VLAN, subnetting, routing, and switching.",
+      "Assisted students with programming assignments, code debugging, technical troubleshooting, and zyBooks-based coursework.",
+      "Collaborated with faculty to develop and facilitate student projects."
+    ],
+    [
+      "Social Media Manager",
+      "Rivier University",
+      "Dec 2023 – Sep 2024",
+      "Developed and published digital content, including social media posts, videos, and graphics, to promote university events, programs, and achievements, contributing to a 25% increase in social media followers.",
+      "Monitored social media channels and implemented proactive engagement strategies to strengthen the university's online presence and reputation.",
+      "Managed community engagement by responding to inquiries, feedback, and comments from the university community."
+    ],
+    [
+      "Senior Developer",
+      "DaVinci Commerce",
+      "May 2023 – Jul 2023",
+      "Developed end-to-end dynamic advertising solutions for Williams Sonoma, resolving technical issues and recommending creative improvements.",
+      "Integrated contextual APIs for weather, date, time, and geolocation to enable real-time content personalization.",
+      "Resolved incorrect API payloads, integration failures, and rendering issues in collaboration with backend teams.",
+      "Analyzed campaign performance and recommended improvements that contributed to increased client sales.",
+      "Collaborated with onshore and offshore project managers to deliver complex projects, contributing to a client contract extension."
+    ],
+    [
+      "Developer",
+      "DaVinci Commerce",
+      "Sep 2019 – May 2023",
+      "Developed interactive and animated web creatives using HTML, CSS, and JavaScript, Greensock for Williams Sonoma, Nike, and Marriott.",
+      "Automated a repetitive advertising workflow, saving four hours of manual work during peak campaign periods.",
+      "Implemented REST API integrations and logic-based content delivery for campaigns generating approximately one million impressions per week.",
+      "Retrieved and filtered CSV data from AWS S3 to support dynamic advertising content.",
+      "Managed client onboarding, campaign configurations, and technical escalations.",
+      "Collaborated with QA teams to develop test cases and ensure cross-browser and device compatibility."
+    ],
+    [
+      "Intern",
+      "DaVinci Commerce",
+      "Mar 2019 – Sep 2019",
+      "Developed animated digital advertisements using clean, maintainable code.",
+      "Delivered a production-ready advertising creative for an APAC client within a single day.",
+      "Gained hands-on experience with Adobe Photoshop, Adobe Animate CC, and Google Web Designer."
+    ]
+  ],
+  "skills": {
+    "Languages": "JavaScript, Python, Java, SQL, HTML5, CSS3",
+    "Web & APIs": "React, Node.js, Flask, REST APIs, JSON",
+    "Databases": "MySQL, MongoDB",
+    "Cloud & DevOps": "AWS S3, Docker, Linux, Git, CI/CD",
+    "Networking": "TCP/IP, IPv4, IPv6, LAN, VLAN, subnetting, routing, switching, SSH",
+    "Practices": "SDLC, Agile, Scrum, testing, debugging, Jira, technical documentation"
+  },
+  "dashboard": "Built a Python and Flask dashboard with a JSON API to track CPU, memory, disk usage and uptime. Packaged it with Docker to help identify resource constraints before they disrupt services."
+}
